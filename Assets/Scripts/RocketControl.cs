@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 
 public class RocketControl : MonoBehaviour
@@ -69,10 +70,19 @@ public class RocketControl : MonoBehaviour
                
             }
 
+            
 
         }
 
+    private void OnCollisionEnter(Collision collision)
+    {
+        //Destroy(this.gameObject);
+        // Destroy(collision.gameObject);
+
+        
+
     }
+}
 
 
 
