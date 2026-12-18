@@ -1,2 +1,15 @@
 fileFormatVersion: 2
 guid: 3acc07e4cd6bb6f40b33cbe1df5feade
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - RightWall: {fileID: 118302481661564550, guid: cad688173fca68d4f9beed4392491205, type: 3}
+  - LeftWall: {fileID: 1336977671292057791, guid: ea621224448ee3744a5cb94eac3f772e, type: 3}
+  - UpWall: {fileID: 5087409818249534013, guid: 85ebd7da51fc6664f84809fca3e91a49, type: 3}
+  - DownWall: {fileID: 831373174069410040, guid: 62bde0650e9d30644a15385242a80e21, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
