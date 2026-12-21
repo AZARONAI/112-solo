@@ -7,7 +7,7 @@ public class RocketControl : MonoBehaviour
     bool rightPressed = false;
     public Rigidbody rb;
     public int Power = 1;
-
+    public ParticleSystem particles;
 
 
 
@@ -67,8 +67,21 @@ public class RocketControl : MonoBehaviour
             {
 
                 rb.AddRelativeForce(Vector3.forward * Power);
+
+                if (!particles.isEmitting)
+                {
+                    particles.Play();
+                }
                
-            }
+            } else
+            {
+
+               if (particles.isEmitting)
+               {
+                    particles.Stop();
+               }
+
+        }
 
             
 
