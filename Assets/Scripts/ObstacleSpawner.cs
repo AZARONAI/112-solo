@@ -1,16 +1,18 @@
 using UnityEngine;
 using System.Collections;
+using TMPro;
 
 public class ObstacleSpawner : MonoBehaviour
 {
 
+    public TextMeshProUGUI displayText;
     public GameObject RightWall;
     public GameObject LeftWall;
     public GameObject UpWall;
     public GameObject DownWall;
 
     private int WallType;
-    private int delay = 5;
+    private float delay = 2.5f;
     private int score = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -101,28 +103,35 @@ public class ObstacleSpawner : MonoBehaviour
             if (score > 10)
             {
 
-                delay = 4;
+                delay = 2f;
 
             }
             else if (score > 20)
             {
 
-                delay = 3;
+                delay = 1.5f;
 
             }
             else if (score > 30)
             {
 
-                delay = 2;
+                delay = 0.5f;
 
             } else if (score > 45)
             {
 
-                delay = 1;
+                delay = 0.25f;
+
+            } else if (score > 55)
+            {
+
+                 delay = 0.1f;
 
             }
 
-            yield return new WaitForSeconds(delay);
+
+
+        yield return new WaitForSeconds(delay);
         }
 
 
@@ -136,6 +145,6 @@ public class ObstacleSpawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+       displayText.text = score.ToString();
     }
 }

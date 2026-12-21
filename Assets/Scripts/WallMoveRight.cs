@@ -3,11 +3,12 @@ using UnityEngine;
 
 public class WallMoveRight : MonoBehaviour
 {
-    public float speed;
+    private float speed;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         transform.localScale = new Vector3(1, Random.Range(7, 14), 1);
+        speed = Random.Range(0.005f, 0.02f);
     }
 
     // Update is called once per frame
