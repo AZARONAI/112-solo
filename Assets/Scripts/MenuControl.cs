@@ -13,18 +13,22 @@ public class MenuControl : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //checks if the space key is pressed
         if (Input.GetKeyDown(KeyCode.Space))
         {
-
+            //loads the game scene
             SceneManager.LoadScene("game");
 
         }
 
+        //checks if the down arrow is being pressed
         if (Input.GetKeyDown(KeyCode.DownArrow))
         {
 
-            SceneManager.LoadScene("controls");
+            //loads the controls scene
+            SceneManager.LoadScene("Controls");
 
         }
     }
 }
+

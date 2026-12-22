@@ -12,9 +12,11 @@ public class MenuControlLose : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //check if space is pressed
         if (Input.GetKeyDown(KeyCode.Space))
         {
 
+            //load the title scene
             SceneManager.LoadScene("Title");
 
         }

@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/game.unity
     guid: a4ae23413119c2849ba6d716a661a39b
+  - enabled: 1
+    path: Assets/Scenes/Lose.unity
+    guid: 64c9ebe2a17e1bc41839f81e98f4c5b9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

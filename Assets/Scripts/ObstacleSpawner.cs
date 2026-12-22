@@ -20,8 +20,8 @@ public class ObstacleSpawner : MonoBehaviour
     {
         while (true)
         {
-           // WallType = 
-            WallType = Random.Range(1, 6);
+
+            WallType = Random.Range(1, 9);
             Debug.Log(WallType);
 
             switch (WallType)
@@ -67,9 +67,9 @@ public class ObstacleSpawner : MonoBehaviour
                     break;
 
                 case 6:
-                    var pos6 = new Vector3(0, -16, Random.Range(-35, -23));
+                    var pos6 = new Vector3(0, -26, Random.Range(-35, -23));
                     Instantiate(DownWall, pos6, transform.rotation);
-                    pos6 = new Vector3(0, -16, Random.Range(26, 28));
+                    pos6 = new Vector3(0, -26, Random.Range(26, 28));
                     Instantiate(DownWall, pos6, transform.rotation);
                    
 
@@ -87,10 +87,10 @@ public class ObstacleSpawner : MonoBehaviour
 
                 case 8:
 
-                    var pos8 = new Vector3(0, Random.Range(0, 20), -40);
-                    Instantiate(RightWall, pos8, transform.rotation);
-                    pos8 = new Vector3(0, Random.Range(-14, 6), -40);
-                    Instantiate(RightWall, pos8, transform.rotation);
+                    var pos8 = new Vector3(0, Random.Range(0, 20), 32);
+                    Instantiate(LeftWall, pos8, transform.rotation);
+                    pos8 = new Vector3(0, Random.Range(-14, 6), 32);
+                    Instantiate(LeftWall, pos8, transform.rotation);
 
                     break;
 
