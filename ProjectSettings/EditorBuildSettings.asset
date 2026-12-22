@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/Setup.unity
+    guid: b24f92961368f0f488925b02bdeec242
+  - enabled: 1
+    path: Assets/Scenes/Title.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Controls.unity
+    guid: a7129893708382e46b0d11e2d7103c84
+  - enabled: 1
+    path: Assets/Scenes/game.unity
+    guid: a4ae23413119c2849ba6d716a661a39b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

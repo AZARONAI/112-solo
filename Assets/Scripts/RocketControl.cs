@@ -1,5 +1,6 @@
 using JetBrains.Annotations;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class RocketControl : MonoBehaviour
 {
@@ -8,6 +9,8 @@ public class RocketControl : MonoBehaviour
     public Rigidbody rb;
     public int Power = 1;
     public ParticleSystem particles;
+
+    public AudioSource thruster;
 
 
 
@@ -71,11 +74,12 @@ public class RocketControl : MonoBehaviour
                 if (!particles.isEmitting)
                 {
                     particles.Play();
+                    thruster.Play();
                 }
                
             } else
             {
-
+                thruster.Stop();
                if (particles.isEmitting)
                {
                     particles.Stop();
@@ -89,10 +93,9 @@ public class RocketControl : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        //Destroy(this.gameObject);
-        // Destroy(collision.gameObject);
 
-        
+        SceneManager.LoadScene("Lose");
+
 
     }
 }
